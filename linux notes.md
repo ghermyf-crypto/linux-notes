@@ -282,7 +282,7 @@ chage \-M 90 \-m 1 \-W 7
 
 **/etc/pam.d:** the directory that has all of pam related stuff 
 
-## 1\.[Ghermys Linux Scripts](https://drive.google.com/drive/u/0/folders/1qoyUOkkBG4Ge7mconpe-MMzylXHrLK28)
+
 
 # **PAM** 
 
