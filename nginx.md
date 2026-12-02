@@ -1,4 +1,4 @@
-Nginx install
+# Nginx install
 
 #To install nginx install:
 sudo apt update&&sudo apt install nginx -y
@@ -7,7 +7,7 @@ sudo apt update&&sudo apt install nginx -y
 nginx -v
 
 
-Nginx starting
+# Nginx starting
 
 #Nginx service starting:
 sudo service nginx status
@@ -19,13 +19,13 @@ sudo service nginx start
 #so after starting it allways check for open ports
 #if port 80 is not enabled configre the firewall to allow port 80 tcp
 
-Testing nginx 
+# Testing nginx 
 
 #use curl to test if nginx is enabled
 curl localhost or curl -I localhost
 
 
-Seting up a website
+# Seting up a website
 
 #make the directoy for the site
 sudo mkdir -p /var/ww/site1
@@ -37,7 +37,7 @@ sudo chown -R %USER:$USER /var/www/site1
 vim /var/www/site1/index.html
 
 
-Making config files
+# Making config files
 
 
 #cd into nigix config dir
@@ -51,7 +51,7 @@ sudo touch site1.conf
 ls -l site1.conf
 
 
-Adding contencs to the config file
+# Adding contencs to the config file
 
 
 #common stuff for the .conf file
@@ -92,7 +92,7 @@ server { #this line defines the server
 #the try file is $uri $uri/ =404 if the derectory doesn't exist it returns the 404 error
 
 
-Loading the config files and testing them
+# Loading the config files and testing them
 
 
 #to test nginx
@@ -100,7 +100,7 @@ sudo nginx -t
 #if it returns syntax is ok test is successful the config file
 #if it returns a error go and check if the line it returned and fix it
 
-Testing nginx
+# Testing nginx
 
 #reload the site instead of stop and starting it
 sudo service nginx reload
@@ -112,7 +112,7 @@ curl -I https://site1.test
 127.0.0.1 site1.test
 
 
-Summary
+# Summary
 Set up a document root: A dedicated directory for your website's files.
 Create a Server Block: A configuration file in /etc/nginx/conf.d/ that maps a domain name to that directory.
 Validate and Reload: Checking for syntax errors before applying changes.
