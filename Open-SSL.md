@@ -1,7 +1,7 @@
-#OPEN SSL
+# OPEN SSL
 
 
-#Open SSL Examaple
+# Open SSL Examaple
 
 #check what version of open ssl you have instlled
 openssl versionl
