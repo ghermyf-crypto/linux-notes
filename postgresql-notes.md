@@ -8,14 +8,20 @@
 
 web site for this:
 https://downloads.cisecurity.org/#/
+
 1.)overview general info and tos
+
 2.)defititions
+
 if it says aduomated do script can be run 
 if it says manual u cant do it ur self
+
+
 # Recommendations
 #this is where th benchmarks starts
 
 # example
+
 #app security
 apt isntall postgressql
 #1.2 and 1.1 are just installing
