@@ -3,7 +3,7 @@ OPEN SSL
 
 Open SSL Examaple
 
-#cehck what version of open ssl you have instlled
+#check what version of open ssl you have instlled
 openssl version
 #now display the help menu to see a list of available command and confirm that OpenSSL is functioning correctly
 openssl help
