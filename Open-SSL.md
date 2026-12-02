@@ -1,14 +1,12 @@
-OPEN SSL
+#OPEN SSL
 
 
-Open SSL Examaple
+#Open SSL Examaple
 
 #check what version of open ssl you have instlled
 openssl versionl
-
 #now display the help menu to see a list of available command and confirm that OpenSSL is functioning correctly
 openssl help
-
 #as a exapmle make a new file called sample.txt to use as a exaple
 touch sample.txt 
 
@@ -21,7 +19,9 @@ cat sample.txt
 
 
 
-Making a Symmetric Encryption Key
+
+# Making a Symmetric Encryption Key
+
 
 
 
@@ -48,7 +48,7 @@ chmod 600 symmetrc_key.hex
 
 
 
-File Incrption with AES
+#File Incrption with AES
 
 
 
@@ -64,7 +64,7 @@ File Incrption with AES
 openssl enc -aes-256-cbc -in sample.txt -out sample.enc -pass file:symmetric_key.hex
 
 
-File Decrpition
+#File Decrpition
 
 
 #to decrypt the file use openssl enc but with the -d command to enable ecryption
