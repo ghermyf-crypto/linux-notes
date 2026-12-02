@@ -1,11 +1,11 @@
-What is a Reverse Proxy
+# What is a Reverse Proxy
 Reverse Proxy like a receptionist at a large company. 
 When you call the main number, you don't speak directly to the CEO or the support team.
  You speak to the receptionist, who asks "How can I help you?" 
  then transfers your call to the right person.
  
  
- Making the Back End 
+ # Making the Back End 
  #first make the directive for the reverse proxy
   mkdir -p ~/project/app
  #add the stuff the index.html file
@@ -14,7 +14,7 @@ When you call the main number, you don't speak directly to the CEO or the suppor
  #nginx will be the entry point for this python app
  
 python3 -m http.server 8000 &
-# the 8000 is the port its running on and the * tell it to run in the background
+#the 8000 is the port its running on and the * tell it to run in the background
 
 #verfiy its runnning with netstat or ss
 
@@ -27,7 +27,7 @@ ss -tuln | grep -i '8000'
 #both of these commands do the same thing its jsut netstat has been phased out and is not included in the deafult linxu kernal install
 
 
-Configuring The Reverse Proxy
+# Configuring The Reverse Proxy
 
 #edit the niginx config file 
 #edit /etc/nginx/nginx.conf or /etc/nginx/sites-enabled
@@ -62,7 +62,7 @@ sudo nginx -t
 #test the proxy 
 curl http://localhost/app/ or curl -I http://localhost/app/
 
-Summary
+# Summary
 Host a simple backend application using Python.
 Configure Nginx with a location block for routing.
 Forward traffic using the proxy_pass directive.
