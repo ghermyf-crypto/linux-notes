@@ -1,6 +1,5 @@
 
 
-## **Linux Checklist**
 
 # 1\. ReadMe
 
