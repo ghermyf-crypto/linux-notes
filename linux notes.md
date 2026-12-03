@@ -1,32 +1,4 @@
-# ROUND 1 DEBIAN PASSWORD
 
-pparker (you)  
-	password: Fr13ndlyN31ghb0r\!  
-tstark  
-	password: 1AmIr0nM4n\!  
-ppotts  
-	password: RunTh3C0mp4ny\!  
-hhogan  
-	password: security1  
-nfury  
-	password: D1r3ct0r0fSH13LD  
-mhill  
-	password: D3putyD1r3ct0r\!  
-pcoulson  
-	password: V1nt4g3Tr4d1ngC4rds  
-bbanner  
-swilson  
-sstrange  
-slang  
-cdanvers  
-okoye  
-kbishop  
-ybelova  
-jfoster  
-nleeds  
-mjwatson  
-jtorres  
-pcarter
 
 # **Linux Checklist**
 
