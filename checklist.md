@@ -50,7 +50,14 @@ Adware Banned Unless Crit Service
 
 ## 7\. SSH and critical services
 
+### 7.5\. configure /etc/systcl.d
+#### edit the config file for this 
+
 ## 8\. Configure apache and web services
+
+### 8.5\. Now do Pam and login.defs
+
+#### edit their respective config filesw
 
 ## 9\. Secure services like LightDM by disabling guest login
 
