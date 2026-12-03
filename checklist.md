@@ -1,5 +1,6 @@
 # **Linux Checklist**
 
+
 # 1\. ReadMe
 
 # 2\. Forensics
@@ -64,7 +65,7 @@ in this file disallow enter edit mode and make allow-guest=false
 
 # 12\. Media files that are prohibited
 
-13\. Check for backdoors
+# 13\. Check for backdoors
 
 - [ ] Tini.exe  
 - [ ] JavaScript Backdoors  
@@ -72,7 +73,7 @@ in this file disallow enter edit mode and make allow-guest=false
 - [ ] DarkComet RAT  
 - [ ] VNC
 
-14\. BitTorrent Clients
+# 14\. BitTorrent Clients
 
 - [ ] Transmission  
 - [ ] Deluge  
@@ -84,14 +85,23 @@ in this file disallow enter edit mode and make allow-guest=false
 - [ ] FrostWire  
 - [ ] aMule
 
-15\. Check bashrc (Profile) in home directory  
-16\. Enable the auditd  
+# 15\. Check bashrc (Profile) in home directory  
+
+# 16\. Enable the auditd  
+```
 sudo systemctl enable auditd  
-sudo systemctl start auditd  
-17\. Do not require CTRL+ALT+DEL \[disabled\]  
-18\. Configure automatic updates   
+sudo systemctl start auditd
+```
+
+# 17\. Do not require CTRL+ALT+DEL \[disabled\]  
+
+# 18\. Configure automatic updates   
+
+```
 sudo dpkg-reconfigure \-plow unattended-upgrades\\  
 APT::Periodic::Update-Package-Lists "1";  
 APT::Periodic::Unattended-Upgrade "1";  
-19.review for any vlun
+```
+
+# 19.review for any vlun
 
