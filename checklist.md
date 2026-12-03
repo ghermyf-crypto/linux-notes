@@ -5,6 +5,8 @@
 
 ## 2\. Forensics
 
+###2.5\. Get scripts with git 
+
 ## 3\. Run update in background
 
 ## 4\. Unauthorized users/User Auditing
