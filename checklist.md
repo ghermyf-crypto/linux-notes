@@ -110,5 +110,4 @@ APT::Periodic::Update-Package-Lists "1";
 APT::Periodic::Unattended-Upgrade "1";  
 ```
 
-## 19.review for any vlun
-
+## 19.Review for Any Vlun That Were Missed
