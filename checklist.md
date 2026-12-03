@@ -57,7 +57,7 @@ Adware Banned Unless Crit Service
 
 ### 8.5\. Now do Pam and login.defs
 
-#### edit their respective config filesw
+###### edit their respective config files
 
 ## 9\. Secure services like LightDM by disabling guest login
 
