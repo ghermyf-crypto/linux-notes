@@ -96,6 +96,11 @@ sudo systemctl start auditd
 ```
 
 ## 17\. Do not require CTRL+ALT+DEL \[disabled\]  
+```
+sudo systemctl mask ctrl-alt-del.target
+sudo systemctl daemon-reload
+
+```
 
 ## 18\. Configure automatic updates   
 
