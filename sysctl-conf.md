@@ -1,4 +1,6 @@
-Recommended settings for /etc/sysctl.d/sysctl.conf
+# Etc/sysctl.d/sysctl.conf
+
+## Recommended settings for /etc/sysctl.d/sysctl.conf
 
 | Parameter | Insecure | Recommended | Verdict |
 | :---- | :---- | :---- | :---- |
