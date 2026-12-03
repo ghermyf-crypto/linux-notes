@@ -13,6 +13,14 @@
 ```
 sudo add-apt-repository universe
 ```
+#then u need to add the other repos
+```
+sudo add-apt-repository "deb http://ubuntu.com jammy main restricted universe multiverse"
+sudo add-apt-repository "deb http://ubuntu.com jammy-updates main restricted universe multiverse"
+sudo add-apt-repository "deb http://ubuntu.com jammy-security main restricted universe multiverse"
+sudo add-apt-repository "deb http://ubuntu.com jammy-backports main restricted universe multiverse"
+
+```
 
 ## How to Fix System When the Public Key is Missing
 
