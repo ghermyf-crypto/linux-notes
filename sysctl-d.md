@@ -1,4 +1,4 @@
-# Etc/sysctl.d/sysctl.conf
+# Etc/sysctl.d/security
 
 ## Recommended settings for /etc/sysctl.d/sysctl.conf
 
