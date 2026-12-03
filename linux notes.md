@@ -1,6 +1,6 @@
 
 
-# **Linux Checklist**
+## **Linux Checklist**
 
 # 1\. ReadMe
 
