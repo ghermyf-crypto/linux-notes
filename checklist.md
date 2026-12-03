@@ -1,17 +1,17 @@
 # **Linux Checklist**
 
 
-# 1\. ReadMe
+## 1\. ReadMe
 
-# 2\. Forensics
+## 2\. Forensics
 
-# 3\. Run update in background
+## 3\. Run update in background
 
-# 4\. Unauthorized users/User Auditing
+## 4\. Unauthorized users/User Auditing
 
-# 5\. Configure passwords
+## 5\. Configure passwords
 
-# 6\. Prohibited software
+## 6\. Prohibited software
 
 Hacking Tools
 
@@ -46,11 +46,11 @@ Adware Banned Unless Crit Service
 - [ ] RIP Listener  
 - [ ] WireShark
 
-# 7\. SSH and critical services
+## 7\. SSH and critical services
 
-8\. Configure apache and web services
+## 8\. Configure apache and web services
 
-# 9\. Secure services like LightDM by disabling guest login
+## 9\. Secure services like LightDM by disabling guest login
 
 How to Secure Light DM:
 
@@ -59,13 +59,13 @@ sudo vi /etc/lightdm/lightdm.conf.d/50-no-guest.conf
 in this file disallow enter edit mode and make allow-guest=false 
 ```
 
-# 10\. Disable adm/root login
+## 10\. Disable adm/root login
 
-# 11\. Firewall
+## 11\. Firewall
 
-# 12\. Media files that are prohibited
+## 12\. Media files that are prohibited
 
-# 13\. Check for backdoors
+## 13\. Check for backdoors
 
 - [ ] Tini.exe  
 - [ ] JavaScript Backdoors  
@@ -73,7 +73,7 @@ in this file disallow enter edit mode and make allow-guest=false
 - [ ] DarkComet RAT  
 - [ ] VNC
 
-# 14\. BitTorrent Clients
+## 14\. BitTorrent Clients
 
 - [ ] Transmission  
 - [ ] Deluge  
@@ -85,17 +85,17 @@ in this file disallow enter edit mode and make allow-guest=false
 - [ ] FrostWire  
 - [ ] aMule
 
-# 15\. Check bashrc (Profile) in home directory  
+## 15\. Check bashrc (Profile) in home directory  
 
-# 16\. Enable the auditd  
+## 16\. Enable the auditd  
 ```
 sudo systemctl enable auditd  
 sudo systemctl start auditd
 ```
 
-# 17\. Do not require CTRL+ALT+DEL \[disabled\]  
+## 17\. Do not require CTRL+ALT+DEL \[disabled\]  
 
-# 18\. Configure automatic updates   
+## 18\. Configure automatic updates   
 
 ```
 sudo dpkg-reconfigure \-plow unattended-upgrades\\  
@@ -103,5 +103,5 @@ APT::Periodic::Update-Package-Lists "1";
 APT::Periodic::Unattended-Upgrade "1";  
 ```
 
-# 19.review for any vlun
+## 19.review for any vlun
 
