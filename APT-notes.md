@@ -21,6 +21,7 @@ sudo add-apt-repository "deb http://ubuntu.com jammy-security main restricted un
 sudo add-apt-repository "deb http://ubuntu.com jammy-backports main restricted universe multiverse"
 
 ```
+#if that doesn't work then look up the repos and copy and paste theminto the sourcelist file
 
 ## How to Fix System When the Public Key is Missing
 
@@ -52,4 +53,30 @@ ll /etc/apt/keyrings/ubuntu-archive-keyring.gpg
 #Then update the cache with sudo apt update
 ```
 sudo apt update
+```
+
+# Another way to fix broken repos
+
+#you can deleate the old ubuntu soure dir when u added the fixed source url int he sourcelsit config file
+
+```
+sudo rm /etc/apt/sources.list.d/archive_uri-http_ubuntu_com-jammy.list
+```
+
+#make shure it did't mess up the sourceslist config file 
+```
+cat /etc/apt/sources.list
+```
+#if it is messed up them fix it 
+
+```
+sudo vi /etc/apt/sources.list
+```
+
+#then add these lines to it
+```
+deb http://archive.ubuntu.com/ubuntu/ jammy main restricted universe multiverse
+deb http://archive.ubuntu.com/ubuntu/ jammy-updates main restricted universe multiverse
+deb http://archive.ubuntu.com/ubuntu/ jammy-security main restricted universe multiverse
+deb http://archive.ubuntu.com/ubuntu/ jammy-backports main restricted universe multiverse
 ```
