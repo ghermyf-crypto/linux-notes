@@ -55,7 +55,7 @@ ll /etc/apt/keyrings/ubuntu-archive-keyring.gpg
 sudo apt update
 ```
 
-# Another way to fix broken repos
+# how to fix a 404
 
 #you can deleate the old ubuntu soure dir when u added the fixed source url int he sourcelsit config file
 
@@ -79,4 +79,37 @@ deb http://archive.ubuntu.com/ubuntu/ jammy main restricted universe multiverse
 deb http://archive.ubuntu.com/ubuntu/ jammy-updates main restricted universe multiverse
 deb http://archive.ubuntu.com/ubuntu/ jammy-security main restricted universe multiverse
 deb http://archive.ubuntu.com/ubuntu/ jammy-backports main restricted universe multiverse
+```
+
+#then run apt update and look for 404
+```
+sudo apt update | grep '404'
+```
+
+#if it doesn't appear then thats good
+#if it does ur ded
+
+# To Fix a cdrom error
+
+#edit the source files
+```
+sudo vi /etc/apt/sources.list
+```
+#find the line with cdrom in it
+#and comit it out
+
+#run apt update to update teh chace
+```
+sudo apt update
+```
+# another way to fix a broken gpg key
+
+#download the missing key 
+```
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 871920D1991BC93C
+```
+
+#adn run aot update
+```
+sudo pat update
 ```
