@@ -113,3 +113,18 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 871920D1991BC93C
 ```
 sudo pat update
 ```
+# how to fix a motizalla i386 error
+
+#edit the motizalla config files
+```
+sudo vi /etc/apt/sources.list.d/mozilla.list
+```
+#edit these linuxsto look like this
+```
+deb [arch=amd64 signed-by=/etc/apt/keyrings/mozilla.gpg] https://packages.mozilla.org/apt mozilla main
+```
+
+#then run apt update to update the chace file for apt
+```
+sudo apt update
+```
