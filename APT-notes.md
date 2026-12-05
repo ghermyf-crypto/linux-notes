@@ -143,17 +143,16 @@ sudo install -d -m 0755 /etc/apt/keyrings
 #downlaod and import the mozilla keysigning repo and save it
 
 ```
-wget -q https://packages.mozilla.org/apt/repo-signing-key.gpg -O- | sudo tee /etc/apt/keyrings/packages.mozilla.org.gpg > /dev/null
+wget -q https://packages.mozilla.org/apt/repo-signing-key.gpg -O- | gpg --dearmor | sudo tee /etc/apt/keyrings/packages.mozilla.org.gpg > /dev/null
 ```
 
 #this is secful if the thing is written to /etc/apt/keyrings/packages.mozilla.org.gpg
 
-#add the motizlla key to the source list with echo pared withthe tee command
+#so to verify check it with cat
 
 ```
-echo "deb [signed-by=/etc/apt/keyrings/packages.mozilla.org.gpg] https://packages.mozilla.org/apt mozilla main" | sudo tee /etc/apt/sources.list.d/mozilla.list > /dev/null
+cat /etc/apt/sources.list.d//mozilla.list
 ```
-
 #now update the package source list with apt update
 
 ```
