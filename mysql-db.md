@@ -26,7 +26,7 @@ sudo service mysql start
 ```
 #or if u have systemd installed
 
-``
+```
 sudo systemctl start mysql
 ```
 
@@ -88,7 +88,7 @@ sudo mysql -u root -e "SHOW DATABASES;" | tee /home/labex/project/system_databas
 ```
 
 
-###What do the flags do?
+### What do the flags do?
 
 
 #The ```-e``` option tell mysql to execurete the sql statemetn fomr the terminal instead the the mysql termainal
@@ -209,10 +209,9 @@ CREATE USER 'reports_user'@'%' IDENTIFIED BY 'reports123';
 ```
 
 #make a user with no password
-
 ```
 CREATE USER 'intern'@'localhost';```
-
+```
 ## What does each section do?
 
 ### acces and conection
@@ -229,8 +228,7 @@ CREATE USER 'intern'@'localhost';```
 ## checking users
 
 
-#to check the users we made we will use the ```SLECT User``` command
-
+#to check the users we made we will use the ```SELECT User``` command
 ```
 SELECT User, Host FROM mysql.user;
 ```
