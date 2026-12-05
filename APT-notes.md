@@ -128,3 +128,28 @@ deb [arch=amd64 signed-by=/etc/apt/keyrings/mozilla.gpg] https://packages.mozill
 ```
 sudo apt update
 ```
+
+# how to fix a missing mozilla key
+
+
+#check if the dir for keyring storeage exists
+
+```
+sudo install -d -m 0755 /etc/apt/keyrings
+```
+
+#its there are not error message thats good
+
+#downlaod and import the mozilla keysigning repo and save it
+
+```
+wget -q https://packages.mozilla.org/apt/repo-signing-key.gpg -O- | sudo tee /etc/apt/keyrings/packages.mozilla.org.gpg > /dev/null
+```
+
+#this is secful if the thing is written to /etc/apt/keyrings/packages.mozilla.org.gpg
+
+#now update the package source list with apt update
+
+```
+sudo apt update
+```
