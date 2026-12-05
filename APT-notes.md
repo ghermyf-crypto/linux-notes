@@ -148,6 +148,12 @@ wget -q https://packages.mozilla.org/apt/repo-signing-key.gpg -O- | sudo tee /et
 
 #this is secful if the thing is written to /etc/apt/keyrings/packages.mozilla.org.gpg
 
+#add the motizlla key to the source list with echo pared withthe tee command
+
+```
+echo "deb [signed-by=/etc/apt/keyrings/packages.mozilla.org.gpg] https://packages.mozilla.org/apt mozilla main" | sudo tee /etc/apt/sources.list.d/mozilla.list > /dev/null
+```
+
 #now update the package source list with apt update
 
 ```
