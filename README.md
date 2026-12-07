@@ -10,6 +10,9 @@
 5.) openSSL
 
 
+# --------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 # IMPORTANT
 ## most of the commads here work with debian/ubuntu based systems
 ## but if any of them have service in them that is a systemd altertive
