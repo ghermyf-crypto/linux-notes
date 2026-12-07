@@ -16,7 +16,7 @@
 # IMPORTANT
 ## most of the commads here work with debian/ubuntu based systems
 ## but if any of them have ```service``` in them that is a ```systemctl``` altertive
-## service and systemctl have many difference so i made a table
+## ```service``` and ```systemctl``` have many difference so i made a table
 
 | Aspect | `service` | `systemctl` |
 | :--- | :--- | :--- |
