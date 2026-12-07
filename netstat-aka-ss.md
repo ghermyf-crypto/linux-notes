@@ -85,17 +85,17 @@ unix  2      [ ACC ]     STREAM     LISTENING     34567    /tmp/.X11-unix/X0
 ```
 sudo netstat -tulpn
 ```
-# or if u dont know what port numbers are linked to said port drop the n
+#or if u dont know what port numbers are linked to said port drop the n
 ```
 sudo netstat -tulp
 ```
 
 ### what do the flags mean?
 
-# t: Displays TCP connections.
-# u: Displays UDP connections.
-# n: Displays numerical addresses.
-# p: Shows the process ID (PID) and name of the program to which the socket belongs
+#### t: Displays TCP connections.
+#### u: Displays UDP connections.
+#### n: Displays numerical addresses.
+#### p: Shows the process ID (PID) and name of the program to which the socket belongs
 
 
 #if done right the output should look like this
