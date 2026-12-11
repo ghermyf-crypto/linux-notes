@@ -12,6 +12,14 @@
 
  ----------------------------------------------------------------
 
+ ## to get teh txt editor i use u need to isntall it
+
+ ```
+sudo apt install vim
+```
+
+ ----------------------------------------------------------------
+
 
 # IMPORTANT
 ## most of the commads here work with debian/ubuntu based systems
@@ -27,3 +35,17 @@
 | **Requires root** | Yes | Yes |
 | **Works without systemd** | Yes (init scripts) | No |
 | **Common actions** | `start`, `stop`, `restart`, `status` | `start`, `stop`, `restart`, `enable`, `disable`, `status` |   
+
+
+------------------------------------------------------------------
+
+
+# LIGHT DM 
+
+## to check for hidden usr in the lgihtdm stuff 
+
+## edit /etc/lightdm/users.conf
+
+```
+sudo vim /etc/lightdm/users.conf
+```
