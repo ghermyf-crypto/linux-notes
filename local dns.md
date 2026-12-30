@@ -7,7 +7,7 @@
 #get the ```/etc/hosts```
 
 ```
-less /etc/hosts
+more /etc/hosts
 ```
 
 #### what does it mean
